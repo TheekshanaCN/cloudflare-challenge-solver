@@ -1,6 +1,6 @@
 <h1 align="center">cloudflare challenge solver</h1>
 
-<h3 align="center">Solves and fetches an endpoint that is behind CloudFlare's UAM/Bot-Fight/Turnstile/Captcha challenge page. Works perfectly with datacenter / bad-rep IPs, but residential IPs are faster as they don't require PoW.</h3>
+<p align="center">Solves and fetches an endpoint that is behind CloudFlare's challenges.</p>
 
 <p align="center">
   <b>It does not use a browser. A new, slightly different, synthetic fingerprint is generated on runtime for each solve.</b>
