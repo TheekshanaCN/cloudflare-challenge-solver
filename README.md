@@ -10,6 +10,15 @@
   <a href="https://discord.gg/PQQUNm7CJa">Discord</a>
 </h1>
 
+# Free API
+
+I am hosting a **free** API for solving Cloudflare challenge(s). 
+If that is something you'd wanna try or use, check out: [proofofbot.de](https://proofofbot.de/)
+
+
+**It's free, why?**
+> I'm currently just testing out the infrastructure and looking for feedback, it costs close to nothing for me to host and the base version of the solver itself is open sourced anyways.
+
 ## Demo
 
 ![uam demo](images/uam.png)
